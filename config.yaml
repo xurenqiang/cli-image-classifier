@@ -1,0 +1,12 @@
+model:
+  name: resnet18
+  pretrained: true
+
+predict:
+  topk: 3
+
+paths:
+  log_file: logs/predict.log
+
+logging:
+  level: INFO
